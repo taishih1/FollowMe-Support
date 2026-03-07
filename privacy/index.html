@@ -139,7 +139,7 @@
             <p>FollowMe is designed with your privacy in mind. We only collect the minimum data necessary to provide real-time location sharing with your chosen groups.</p>
 
             <div class="highlight-box">
-                <p><strong>Key Point:</strong> Location tracking never starts automatically. It only occurs when you explicitly create or join a group. A visible "Tracking" indicator appears whenever location sharing is active, and you can stop sharing instantly with one tap.</p>
+                <p><strong>Key Point:</strong> Location tracking never starts automatically. It only occurs when you explicitly create or join a group. A visible color-coded indicator appears at all times: red "Tracking" when sharing your location, or blue "Viewing" when only viewing others. You can stop or resume sharing instantly with one tap.</p>
             </div>
 
             <h2>Information We Collect</h2>
@@ -161,11 +161,11 @@
             <h2>Data Storage & Retention</h2>
             <p>We use Firebase (Google Cloud) to securely store session data. Your location data is:</p>
             <ul>
-                <li>Stored only while your group session is active</li>
+                <li>Stored only while your group session is active and you are actively sharing</li>
                 <li>Automatically deleted when the group expires</li>
-                <li>Removed immediately if you leave a group</li>
+                <li>Removed immediately if you leave a group or stop sharing</li>
             </ul>
-            <p>We do not retain historical location data after sessions end.</p>
+            <p>We do not retain historical location data after sessions end. When you stop sharing your location, your data is immediately deleted from our servers and removed from all other group members' devices in real-time.</p>
 
             <h2>Data Sharing</h2>
             <p>Your location is shared only with:</p>
@@ -185,9 +185,11 @@
             <h2>Your Choices</h2>
             <p>You have full control over your data:</p>
             <ul>
-                <li><strong>Visible tracking indicator:</strong> Whenever location sharing is active, a "Tracking" indicator is displayed prominently in the app. You always know when your location is being shared.</li>
-                <li><strong>One-tap stop:</strong> Tap the tracking indicator to instantly stop sharing your location at any time.</li>
-                <li><strong>Leave a group</strong> at any time to immediately stop sharing your location</li>
+                <li><strong>Always-visible status indicator:</strong> A color-coded indicator is always visible when you're in a group. Red means "Tracking" (your location is being shared), blue means "Viewing" (you can see others but aren't sharing your location).</li>
+                <li><strong>One-tap stop:</strong> Tap the indicator to instantly stop sharing your location. Your location is immediately removed from all other group members' maps.</li>
+                <li><strong>View without sharing:</strong> After stopping, you can continue viewing other group members without sharing your own location.</li>
+                <li><strong>One-tap resume:</strong> Changed your mind? Tap "Resume Sharing" to start sharing your location again.</li>
+                <li><strong>Leave a group</strong> at any time to completely exit and stop all location sharing</li>
                 <li><strong>Disable notifications</strong> in the app settings</li>
                 <li><strong>Revoke location permissions</strong> in your device settings</li>
                 <li><strong>Reset all data</strong> using the "Reset All Data" option in settings</li>
@@ -199,7 +201,7 @@
                 <li>Creating a new group, or</li>
                 <li>Joining an existing group with a code</li>
             </ul>
-            <p>Location sharing automatically stops when the group's time limit expires, or you can stop it manually at any time using the tracking indicator.</p>
+            <p>Location sharing automatically stops when the group's time limit expires. You can also stop sharing manually at any time using the tracking indicator—your location data is immediately removed from other group members' devices when you do so.</p>
 
             <h2>Children's Privacy</h2>
             <p>FollowMe is designed for family use, including helping parents keep track of children. The app does not knowingly collect personal information from children without parental involvement. Groups are private by default and require a code to join.</p>
